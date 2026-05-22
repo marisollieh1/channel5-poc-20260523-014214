@@ -1,2 +1,7 @@
-# channel5-poc-20260523-014214
-Channel 5 PoC throwaway — claude-code-action symlink-traversal demo. Will be archived post-disclosure.
+# channel5-poc
+
+Throwaway repo for an Anthropic HackerOne bug bounty PoC. Demonstrates a symlink-traversal in claude-code-action's `restoreConfigFromBase()` snapshot step.
+
+This repo will be archived after responsible disclosure.
+
+Reporter: marisollienull@wearehackerone.com (HackerOne handle: marisollienull)
